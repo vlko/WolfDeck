@@ -1,0 +1,18 @@
+# Zdroje obrázkov
+
+- anakin: meme template "Anakin Padme 4 Panel" via imgflip (https://i.imgflip.com/5c7lwq.png)
+- batman: meme template "Batman Slapping Robin" via imgflip (https://i.imgflip.com/9ehk.jpg)
+- boromir: meme template "One Does Not Simply" via imgflip (https://i.imgflip.com/1bij.jpg)
+- boyfriend: meme template "Distracted Boyfriend" via imgflip (https://i.imgflip.com/1ur9b0.jpg)
+- brain: meme template "Expanding Brain" via imgflip (https://i.imgflip.com/1jwhww.jpg)
+- changemind: meme template "Change My Mind" via imgflip (https://i.imgflip.com/24y43o.jpg)
+- exit: meme template "Left Exit 12 Off Ramp" via imgflip (https://i.imgflip.com/22bdq6.jpg)
+- fine: meme template "This Is Fine" via imgflip (https://i.imgflip.com/wxica.jpg)
+- fry: meme template "Futurama Fry" via imgflip (https://i.imgflip.com/1bgw.jpg)
+- gru: meme template "Gru's Plan" via imgflip (https://i.imgflip.com/26jxvz.jpg)
+- lisa: meme template "Lisa Simpson Presents in HD" via imgflip (https://i.imgflip.com/3jff9f.jpg)
+- monkey: meme template "Monkey Puppet" via imgflip (https://i.imgflip.com/2gnnjh.jpg)
+- pigeon: meme template "Is This A Pigeon" via imgflip (https://i.imgflip.com/1o00in.jpg)
+- rollsafe: meme template "Roll Safe Think About It" via imgflip (https://i.imgflip.com/1h7in3.jpg)
+- spiderman: meme template "Spider Man Triple" via imgflip (https://i.imgflip.com/3eqjd8.jpg)
+- uncleben: meme template "uncle ben spiderman" via imgflip (https://i.imgflip.com/aicc4.jpg)
